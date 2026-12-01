@@ -33,3 +33,20 @@ The project includes data cleaning, exploratory analysis, data visualization and
 Irfan Khan
 
 Aspiring Data Analyst
+
+## Key Findings
+
+1. **Restaurant Popularity:** Onesta received the highest number of votes.
+2. **Restaurant Ratings:** Byg Brewski Brewing Company achieved an average rating of 4.9.
+3. **Location Analysis:** BTM had the highest number of restaurant listings.
+4. **Cuisine Analysis:** North Indian cuisine showed a strong presence.
+5. **Online Ordering:** Compared online ordering availability with customer rating patterns.
+6. **Cost Analysis:** Grouped restaurants into cost categories to understand affordability patterns.
+
+## Conclusion
+
+The analysis provides insights into restaurant distribution, popularity, customer ratings, cuisines and pricing patterns.
+
+## Dataset Limitations
+
+The dataset does not contain actual order transactions or revenue information. Therefore, actual sales and revenue trends cannot be determined.
